@@ -11,5 +11,6 @@ Esta vez la Wiki de la siguiente manera explicando el funcionamiento del código
 * [Clasificación](https://github.com/Njdream/Formula-E-CE-TEC-Part-2/wiki/Clasificaci%C3%B3n)
 * [Modificación de piloto](https://github.com/Njdream/Formula-E-CE-TEC-Part-2/wiki/Modificaci%C3%B3n-del-piloto)
 * [Plan de módulos](https://github.com/Njdream/Formula-E-CE-TEC-Part-2/wiki/Plan-de-modulos)
+* [Bitácora](https://github.com/Njdream/Formula-E-CE-TEC-Part-2/wiki/Bit%C3%A1cora)
 
 ![](https://i.imgur.com/3lcyfyO.png)
