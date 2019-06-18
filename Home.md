@@ -9,4 +9,4 @@ Esta vez la Wiki de la siguiente manera explicando el funcionamiento del código
 * Nuevo piloto 
 * About
 * Clasificación
-* Modificación de piloto
+* [Modificación de piloto](https://github.com/Njdream/Formula-E-CE-TEC-Part-2/wiki/Modificaci%C3%B3n-del-piloto)
