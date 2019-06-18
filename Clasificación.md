@@ -1,0 +1,5 @@
+La Clasificación será hecha por diferentes entradas de texto que se bloquearan para que no se puedan editar y solo sean para la visualización, lo importante de esto es como se realiza el acomodo de la clasificación.
+1. Primero tendremos que escoger la manera que queramos ver la clasificación ya sea de menor a mayor, o de mayor a menor y también de la puntuación que queremos ver, si RGP o REP.
+1. La base de datos envía la lista de los pilotos que tiene inscritos y estos pasan por un acomodo según su puntuación que hayamos elegido anteriormente, se ordenan a través de Mergesort que es un algoritmo de ordenamiento algo reconocido
+
+Cabe recordar que en esta ventana se encontrará los botones [Agregar/Actualizar puntos](https://github.com/Njdream/Formula-E-CE-TEC-Part-2/wiki/Modificaci%C3%B3n-del-piloto) y [Modificar piloto](https://github.com/Njdream/Formula-E-CE-TEC-Part-2/wiki/Modificaci%C3%B3n-del-piloto). Puede darle click a cualquiera para ir a la página que explica mejor para que sirven estos botones
