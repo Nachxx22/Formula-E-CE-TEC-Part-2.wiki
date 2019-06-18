@@ -4,7 +4,7 @@ Continuación del proyecto de computadores Formula E CE TEC de los estudiantes I
 Esta es la parte 2 del proyecto, si quiere ver la primera se encuentra en [Primera parte Formula E CE TEC](https://github.com/Njdream/Formula-E-CE-Tec-Part1)
 
 Esta vez la Wiki de la siguiente manera explicando el funcionamiento del código:
-* Inicio
+* [Inicio](https://github.com/Njdream/Formula-E-CE-TEC-Part-2/wiki/Inicio)
 * Escuderia
 * [Nuevo piloto](https://github.com/Njdream/Formula-E-CE-TEC-Part-2/wiki/Nuevo-piloto)
 * About
