@@ -1,1 +1,12 @@
-Continuación del proyecto de computadores Formula E CE TEC
+Continuación del proyecto de computadores Formula E CE TEC de los estudiantes Ignacio Lorenzo Martínez y Sergio Campos Ríos
+
+
+Esta es la parte 2 del proyecto, si quiere ver la primera se encuentra en [Primera parte Formula E CE TEC](https://github.com/Njdream/Formula-E-CE-Tec-Part1)
+
+Esta vez la Wiki de la siguiente manera explicando el funcionamiento del código:
+* Inicio
+* Escuderia
+* Nuevo piloto 
+* About
+* Clasificación
+* Modificación de piloto
